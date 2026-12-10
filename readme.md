@@ -2,7 +2,7 @@
 
 # Michael Wolf 🐺
 
-**Cybersecurity | Incoming M.S. Cybersecurity & Information Assurance (December 2026) | Detection Engineering | Army**
+**CS Graduate | M.S. Cybersecurity & Information Assurance | Detection Engineering | Army**
 
 Building practical security tooling, detection logic, and automation for defensive cybersecurity.
 
